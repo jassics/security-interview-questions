@@ -33,5 +33,5 @@ Four files in this repo — Application Security, API Security, Web Security, an
 9. [Container Interview Questions](container-security-interview-questions.md)
 10. [SOC Interview Questions](soc-interview-questions.md)
 11. [GRC Interview Questions](grc-interview-questions.md)
-12. [AI Security Interview Questions](ai-security-interview-questions.md)
+12. [AI Security Interview Questions](ai-security-interview-questions.md) — also available as a free [PDF ebook](ebook/AI-Security-Interview-Questions.pdf) (Dec 2026 edition)
 13. [Security Architect Scenario-Based Interview Questions](Security_Architect_Scenario_Questions.md)
